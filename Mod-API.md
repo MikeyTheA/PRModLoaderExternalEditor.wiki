@@ -93,12 +93,6 @@ window.cleanup = () => {
 
 # Other stuff in the sandbox
 
-## toggled
-shows toggled state, true if script is toggled false if not, always true if script is not toggleable
-```js
-if(toggled){/*do something here*/}
-```
-
 ## data
 data that all scripts in your mod share
 refer to the [data api](https://github.com/MikeyTheA/PokeRogueModLoader/wiki/Data-API)
